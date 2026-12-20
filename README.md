@@ -1,40 +1,17 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My First Website</title>
-    <style>
-        body {
-            background: #101827;
-            color: white;
-            text-align: center;
-            font-family: Arial;
-            padding: 60px 15px;
-        }
+# My First Website 🚀
 
-        h1 {
-            color: #38bdf8;
-            font-size: 36px;
-        }
+Hello! I'm quatomartin-cmd.
 
-        p {
-            font-size: 18px;
-        }
+This is my first website, created while learning web development.
 
-        button {
-            background: #38bdf8;
-            color: #101827;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
-</head>
-<body>
-    <h1>Hello World!</h1>
-    <h2>Welcome to My Website</h2>
-    <p>I'm learning web development!</p>
-    <p>Created by quatomartin-cmd</p>
-    <button>My First Button</button>
-</body>
-</html>
+## What I learned
+- HTML basics
+- CSS basics
+- GitHub repositories
+- GitHub Pages
+
+## My Website
+https://quatomartin-cmd.github.io/my-first-project/
+
+More projects coming soon!
